@@ -16,8 +16,8 @@ from pinecone import Pinecone
 # PINECONE CONFIG
 # =====================================================
 
-PINECONE_API_KEY = "pcsk_3BBCcw_Au76xHTBiufXYWQRZgWh6XyAse6k3hdMPvjcdQGLbKyGX8HpmLJHTLNhc4jevpf"
-INDEX_NAME = "face"
+PINECONE_API_KEY = "xxxxxxxxxxxxxxxx"
+INDEX_NAME = "xxxxxxxxxxxxx"
 
 # =====================================================
 # SET ENV VARIABLE
